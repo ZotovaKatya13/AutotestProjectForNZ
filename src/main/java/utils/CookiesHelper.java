@@ -1,8 +1,6 @@
 package utils;
 import org.openqa.selenium.Cookie;
 import com.codeborne.selenide.WebDriverRunner;
-
-import static com.codeborne.selenide.Selenide.open;
 import static com.codeborne.selenide.Selenide.refresh;
 
 

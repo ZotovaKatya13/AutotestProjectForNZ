@@ -3,7 +3,6 @@ import com.codeborne.selenide.logevents.SelenideLogger;
 import io.qameta.allure.selenide.AllureSelenide;
 import org.testng.annotations.AfterTest;
 import org.testng.annotations.BeforeTest;
-import pages.LoginPage;
 import utils.CookiesHelper;
 
 import static com.codeborne.selenide.Selenide.open;
@@ -24,6 +23,5 @@ public class BaseTest {
 
     @AfterTest
     public void tearDown() {
-
     }
 }

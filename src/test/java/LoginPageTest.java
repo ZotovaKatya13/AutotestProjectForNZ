@@ -1,17 +1,8 @@
 import com.codeborne.selenide.Condition;
-import com.codeborne.selenide.Configuration;
 import org.testng.annotations.Test;
 import pages.LoginPage;
 import pages.PersonalAccount;
-import utils.CookiesHelper;
-
 import java.time.Duration;
-
-import static com.codeborne.selenide.Condition.exist;
-import static com.codeborne.selenide.Condition.visible;
-import static com.codeborne.selenide.Selenide.open;
-import static com.codeborne.selenide.Selenide.refresh;
-import static java.lang.Thread.sleep;
 import static org.testng.Assert.assertEquals;
 
 public class LoginPageTest extends BaseTest {
